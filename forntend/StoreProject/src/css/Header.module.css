@@ -1,0 +1,12 @@
+.header{
+    padding: 10px;
+    background: #282c34;
+    color: white;
+}
+.nav{
+    margin: 0 10px;
+}
+.nav a{
+    color: white;
+    margin: 0 10px;
+}
